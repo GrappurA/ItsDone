@@ -42,7 +42,7 @@ const BrutalistTooltip = ({ active, payload, label }) => {
 export default function StarProgressChart(props) {
     const [dayCount, setDayCount] = React.useState(7)
     let data = React.useMemo(() => {
-        return props.data.slice(0, dayCount)
+        return props.data.slice(props.data.length - dayCount, props.data.length)
     }, [props.data, dayCount])
 
     return (
